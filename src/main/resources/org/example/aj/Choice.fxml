@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="TOP_CENTER" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.aj.ChoiceController">
+    <HBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="540.0">
+        <VBox alignment="TOP_CENTER" HBox.hgrow="ALWAYS">
+            <Text fx:id="f" strokeType="OUTSIDE" strokeWidth="0.0" textOrigin="CENTER" />
+        </VBox>
+        <VBox alignment="TOP_CENTER" HBox.hgrow="ALWAYS">
+            <Text fx:id="g" strokeType="OUTSIDE" strokeWidth="0.0" />
+        </VBox>
+        <VBox alignment="TOP_CENTER" HBox.hgrow="ALWAYS">
+            <Text fx:id="h" strokeType="OUTSIDE" strokeWidth="0.0" />
+        </VBox>
+    </HBox>
+    <HBox>
+        <Pane>
+            <Circle fill="DODGERBLUE" layoutX="90.0" layoutY="90.0" radius="90.0" stroke="BLACK" strokeType="INSIDE" />
+            <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="25.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true"> <!--fx:id="image"-->
+                <Image url="@Start.png"/>
+            </ImageView>
+            <Text fx:id="c" layoutX="74.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Легко">
+                <font>
+                    <Font name="Century Gothic" size="16.0" />
+                </font>
+            </Text>
+            <Button alignment="CENTER" ellipsisString="" mnemonicParsing="false" onAction="#easy" opacity="0.0" prefHeight="180.0" prefWidth="180.0">
+                <font>
+                    <Font name="Century Gothic" size="12.0" />
+                </font>
+                <cursor>
+                    <Cursor fx:constant="HAND" />
+                </cursor>
+            </Button>
+        </Pane>
+        <Pane>
+            <Circle fill="DODGERBLUE" layoutX="90.0" layoutY="90.0" radius="90.0" stroke="BLACK" strokeType="INSIDE" />
+            <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="25.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+                <Image url="@Start.png" />
+            </ImageView>
+            <Text fx:id="d" layoutX="66.0" layoutY="93.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Нормаьно">
+                <font>
+                    <Font name="Century Gothic" size="12.0" />
+                </font>
+            </Text>
+            <Button alignment="CENTER" ellipsisString="" mnemonicParsing="false" onAction="#normal" opacity="0.0" prefHeight="180.0" prefWidth="180.0">
+                <font>
+                    <Font name="Century Gothic" size="12.0" />
+                </font>
+                <cursor>
+                    <Cursor fx:constant="HAND" />
+                </cursor>
+            </Button>
+        </Pane>
+        <Pane>
+            <Circle fill="DODGERBLUE" layoutX="90.0" layoutY="90.0" radius="90.0" stroke="BLACK" strokeType="INSIDE" />
+            <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="25.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true">
+                <Image url="@Start.png" />
+            </ImageView>
+            <Text fx:id="e" layoutX="66.0" layoutY="93.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Сложно">
+                <font>
+                    <Font name="Century Gothic" size="16.0" />
+                </font>
+            </Text>
+            <Button alignment="CENTER" ellipsisString="" mnemonicParsing="false" onAction="#hard" opacity="0.0" prefHeight="180.0" prefWidth="180.0">
+                <font>
+                    <Font name="Century Gothic" size="12.0" />
+                </font>
+                <cursor>
+                    <Cursor fx:constant="HAND" />
+                </cursor>
+            </Button>
+        </Pane>
+    </HBox>
+   <Button mnemonicParsing="false" onAction="#back" text="Вернуться в главное меню?">
+      <font>
+         <Font name="Century Gothic" size="12.0" />
+      </font>
+   </Button>
+</VBox>

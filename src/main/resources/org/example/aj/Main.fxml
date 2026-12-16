@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane prefHeight="700.0" prefWidth="900.0"
+      xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.aj.MainController">
+   <ImageView fitHeight="168.0" fitWidth="127.0"
+              layoutX="389.0" layoutY="518.0"
+              pickOnBounds="true" preserveRatio="true">
+   <Image url="@Player.png"/>
+   </ImageView>
+   <Text layoutX="253.0" layoutY="116.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Счёт: 0">
+      <!--wrappingWidth="392.22412109375">-->
+      <font>
+         <Font name="Century Gothic" size="115.0" />
+      </font>
+   </Text>
+</Pane>
