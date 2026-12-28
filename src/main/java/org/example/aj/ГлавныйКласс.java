@@ -19,7 +19,7 @@ public class ГлавныйКласс extends Application {
     public void start(Stage окно) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(ГлавныйКласс.class.getResource("Start.fxml"));
         Scene сцена = new Scene(fxmlLoader.load());
-        окно.setTitle("Стрелочный прыжок");
+        окно.setTitle("Стрелочный НЯМ");
         Image иконка = new Image(getClass().getResourceAsStream("Icon.png"));
         окно.getIcons().add(иконка);
         окно.setScene(сцена);

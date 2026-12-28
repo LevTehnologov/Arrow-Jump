@@ -5,8 +5,6 @@ import javafx.fxml.FXML;
 import javafx.scene.text.Text;
 
 public class StartController {
-    @FXML
-    Text a, b;
 
     @FXML
     private void playButtonClick(ActionEvent event) {
