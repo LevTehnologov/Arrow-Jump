@@ -1,51 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.image.Image?>
-<?import javafx.scene.image.ImageView?>
-<?import javafx.scene.layout.Pane?>
-<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
 <?import javafx.scene.paint.*?>
-<?import javafx.scene.text.Font?>
-<?import javafx.scene.text.Text?>
-<VBox alignment="CENTER" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/26"
-      xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.aj.StartController">
-    <Text strokeType="OUTSIDE" strokeWidth="4.0" text="Стрелочный прыжок" wrappingWidth="747.07373046875" fx:id="a">
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.aj.StartController">
+    <Text fx:id="a" strokeType="OUTSIDE" strokeWidth="4.0" text="Стрелочный НЯМ">
         <font>
-            <Font name="Century Gothic" size="73.0"/>
+            <Font name="Century Gothic" size="73.0" />
         </font>
         <stroke>
             <LinearGradient cycleMethod="REFLECT" startY="1.0">
                 <stops>
                     <Stop>
                         <color>
-                            <Color red="0.2906092405319214" green="1.0"/>
+                            <Color red="0.2906092405319214" green="1.0" />
                         </color>
                     </Stop>
                     <Stop offset="0.26280734005186607">
                         <color>
-                            <Color green="1.0" blue="0.7449236512184143"/>
+                            <Color green="1.0" blue="0.7449236512184143" />
                         </color>
                     </Stop>
                     <Stop offset="0.4926829268292683">
                         <color>
-                            <Color green="0.3870559334754944" blue="1.0"/>
+                            <Color green="0.3870559334754944" blue="1.0" />
                         </color>
                     </Stop>
                     <Stop offset="0.6211305518169581">
                         <color>
-                            <Color red="1.0" blue="0.8666666746139526"/>
+                            <Color red="1.0" blue="0.8666666746139526" />
                         </color>
                     </Stop>
                     <Stop offset="0.8636805304795983">
                         <color>
-                            <Color red="1.0" blue="0.8833333253860474"/>
+                            <Color red="1.0" blue="0.8833333253860474" />
                         </color>
                     </Stop>
                     <Stop offset="1.0">
                         <color>
-                            <Color red="1.0"/>
+                            <Color red="1.0" />
                         </color>
                     </Stop>
                 </stops>
@@ -53,14 +50,16 @@
         </stroke>
     </Text>
     <ImageView fitHeight="200.0" fitWidth="144.0">
-        <Image url="@Player.png"/>
+        <Image url="@Player.png" />
     </ImageView>
     <Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity">
-        <Button alignment="CENTER" ellipsisString="" graphicTextGap="0.0" mnemonicParsing="false"
-                onAction="#playButtonClick" text="Играть">
+        <Button alignment="CENTER" ellipsisString="" graphicTextGap="0.0" mnemonicParsing="false" onAction="#playButtonClick" text="Играть">
             <font>
-                <Font name="Century Gothic" size="100.0"/>
+                <Font name="Century Gothic" size="100.0" />
             </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
         </Button>
     </Pane>
 </VBox>

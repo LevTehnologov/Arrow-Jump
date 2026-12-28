@@ -9,26 +9,26 @@ public class ChoiceController {
     Text c, d, e, f, g, h;
 
     public void initialize() {
-        f.setText("Лучший результат:"+Settings.ЛёгкийРезультат);
-        g.setText("Лучший результат:"+Settings.СреднийРезультат);
-        h.setText("Лучший результат:"+Settings.СложныйРезультат);
+        f.setText("Лучший результат:"+ Настройки.ЛёгкийРезультат);
+        g.setText("Лучший результат:"+ Настройки.СреднийРезультат);
+        h.setText("Лучший результат:"+ Настройки.СложныйРезультат);
     }
     @FXML
     protected void easy(ActionEvent event) {
-        Settings.Сложность = 1;
-        Main.switchSceneWithAlertCatch(event, "Main.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
+        Настройки.Сложность = 1;
+        ГлавныйКласс.switchSceneWithAlertCatch(event, "Main.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
     }
 
     @FXML
     protected void normal(ActionEvent event) {
-        Settings.Сложность = 2;
-        Main.switchSceneWithAlertCatch(event, "Main.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
+        Настройки.Сложность = 2;
+        ГлавныйКласс.switchSceneWithAlertCatch(event, "Main.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
     }
 
     @FXML
     protected void hard(ActionEvent event) {
-        Settings.Сложность = 3;
-        Main.switchSceneWithAlertCatch(event, "Main.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
+        Настройки.Сложность = 3;
+        ГлавныйКласс.switchSceneWithAlertCatch(event, "Main.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
     }
     /**
      *
@@ -36,6 +36,6 @@ public class ChoiceController {
      */
     @FXML
     protected void back(ActionEvent event) {
-        Main.switchSceneWithAlertCatch(event, "Start.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
+        ГлавныйКласс.switchSceneWithAlertCatch(event, "Start.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
     }
 }

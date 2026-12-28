@@ -14,20 +14,20 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 
-public class Main extends Application {
+public class ГлавныйКласс extends Application {
     @Override
     public void start(Stage окно) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource("Start.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(ГлавныйКласс.class.getResource("Start.fxml"));
         Scene сцена = new Scene(fxmlLoader.load());
         окно.setTitle("Стрелочный прыжок");
-        Image image = new Image(getClass().getResourceAsStream("Icon.png"));
-        окно.getIcons().add(image);
+        Image иконка = new Image(getClass().getResourceAsStream("Icon.png"));
+        окно.getIcons().add(иконка);
         окно.setScene(сцена);
         окно.show();
     }
 
-    public static void switchScene(ActionEvent event, String fxmlName) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource(fxmlName));
+    public static void поменятьСцену(ActionEvent event, String fxmlName) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(ГлавныйКласс.class.getResource(fxmlName));
         Parent root = fxmlLoader.load();
         Node source = (Node) event.getSource();
         Scene scene = source.getScene();
@@ -39,7 +39,7 @@ public class Main extends Application {
         stage.setX(screenBounds.getMinX() + (screenBounds.getWidth() - stage.getWidth()) / 2);
         stage.setY(screenBounds.getMinY() + (screenBounds.getHeight() - stage.getHeight()) / 2);
     }
-    public static void alertCatch(String title, String headerText, String contentText) {
+    public static void пойматьАлертом(String title, String headerText, String contentText) {
         Alert alert = new Alert(Alert.AlertType.ERROR);
         alert.setTitle(title);
         alert.setHeaderText(headerText);
@@ -48,14 +48,16 @@ public class Main extends Application {
     }
     public static void switchSceneWithAlertCatch(ActionEvent event, String fxmlName, String title, String headerText, String contentText, boolean showError) {
         try {
-            Main.switchScene(event, fxmlName);
+            ГлавныйКласс.поменятьСцену(event, fxmlName);
         } catch (IOException e) {
             String fullTitle = showError ? title + " " + e.getMessage() + "!" : title;
-            Main.alertCatch(fullTitle, headerText, contentText);
+            ГлавныйКласс.пойматьАлертом(fullTitle, headerText, contentText);
         }
     }
     public static void switchSceneWithAlertCatch(ActionEvent event, String fxmlName, String title, String headerText, String contentText) {
         switchSceneWithAlertCatch(event, fxmlName, title, headerText, contentText, true);
     }
-
+    public static void switchSceneWithAlertCatch(ActionEvent event, String fxmlName, IOException e, String headerText, String contentText) {
+        switchSceneWithAlertCatch(event, fxmlName, "Ой, ошибка"+e.getMessage()+"!", headerText, contentText, true);
+    }
 }

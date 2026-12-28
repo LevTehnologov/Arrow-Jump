@@ -10,6 +10,6 @@ public class StartController {
 
     @FXML
     private void playButtonClick(ActionEvent event) {
-        Main.switchSceneWithAlertCatch(event, "Choice.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
+        ГлавныйКласс.switchSceneWithAlertCatch(event, "Choice.fxml", "Ой, ошибка ", null, "Попробуй ещё раз!");
     }
 }
